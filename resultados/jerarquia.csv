@@ -1,0 +1,20 @@
+Parent_ID,Parent_Name,Topics,Child_Left_ID,Child_Left_Name,Child_Right_ID,Child_Right_Name,Distance
+38,chile_según_región_parte_país,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]",29,carabineros_lugar_comuna_vehículo_pdi,37,chile_país_presidente_gobierno_parte,1.1843422445701057
+37,chile_país_presidente_gobierno_parte,"[0, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18, 19]",36,chile_presidente_gobierno_parte_si,35,región_zona_chile_right_temblor,1.0673504752596916
+36,chile_presidente_gobierno_parte_si,"[0, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 19]",27,caso_abogado_fiscalía_hermosilla_monsalve,34,chile_gobierno_presidente_país_si,1.0147036991391292
+35,región_zona_chile_right_temblor,"[4, 15, 18]",18,servel_electoral_regionales_elecciones_gobernadores,31,región_zona_temblor_chile_right,0.9085456285430201
+34,chile_gobierno_presidente_país_si,"[0, 2, 3, 5, 7, 8, 9, 13, 14, 19]",32,chile_gobierno_presidente_país_si,33,piñera_2024_sebastián_twitter_chile,0.89996642612479
+33,piñera_2024_sebastián_twitter_chile,"[8, 19]",8,2024_club_equipo_colo_twitter,19,piñera_sebastián_sebastián piñera_expresidente_familia,0.8337603953714992
+32,chile_gobierno_presidente_país_si,"[0, 2, 3, 5, 7, 9, 13, 14]",30,gobierno_presidente_boric_chile_partido,25,chile_empresa_empresas_según_año,0.83273240494678
+31,región_zona_temblor_chile_right,"[4, 15]",4,región_zona_temperaturas_precipitaciones_santiago,15,temblor_sismo_magnitud_senapred_km,0.8127995095659204
+30,gobierno_presidente_boric_chile_partido,"[3, 5, 9, 13, 14]",28,incendios_valparaíso_gobierno_región_plan,26,presidente_gobierno_chile_boric_partido,0.8124935651788372
+29,carabineros_lugar_comuna_vehículo_pdi,"[1, 6, 16, 17]",17,accidente_tránsito_conductor_vehículo_pasajeros,22,carabineros_pdi_víctima_lugar_comuna,0.7757472904710486
+28,incendios_valparaíso_gobierno_región_plan,"[13, 14]",13,incendios_valparaíso_forestales_emergencia_reconstrucción,14,alcalde_seguridad_carabineros_gobierno_interior,0.765376614910426
+27,caso_abogado_fiscalía_hermosilla_monsalve,"[10, 11, 12]",24,hermosilla_abogado_corte_caso_fiscalía,11,monsalve_denuncia_interior_manuel monsalve_manuel,0.7234195357401662
+26,presidente_gobierno_chile_boric_partido,"[3, 5, 9]",9,presidente_boric_venezuela_chile_gobierno,23,gobierno_partido_reforma_proyecto_pensiones,0.675799718654731
+25,chile_empresa_empresas_según_año,"[0, 2, 7]",21,empresa_empresas_chile_según_año,7,salud_universidad_estudio_puede_edad,0.6741983698685281
+24,hermosilla_abogado_corte_caso_fiscalía,"[10, 12]",10,hermosilla_abogado_vivanco_luis hermosilla_caso,12,fiscal_prisión_fiscalía_investigación_corte,0.6552104291246145
+23,gobierno_partido_reforma_proyecto_pensiones,"[3, 5]",3,partido_vamos_chile_candidato_chile vamos,5,reforma_pensiones_proyecto_gobierno_ley,0.6541829949932462
+22,carabineros_pdi_víctima_lugar_comuna,"[1, 6, 16]",20,pdi_víctima_hombre_lugar_policía,16,carabineros_vehículo_robo_sujetos_dos,0.6534461242339887
+21,empresa_empresas_chile_según_año,"[0, 2]",2,servicio_sernac_subsidio_empresa_luz,0,chile_empresa_empresas_crecimiento_año,0.5850936737964543
+20,pdi_víctima_hombre_lugar_policía,"[1, 6]",1,víctima_hombre_pdi_lugar_homicidios,6,carabineros_pdi_vehículo_policía_armas,0.5252401137915487

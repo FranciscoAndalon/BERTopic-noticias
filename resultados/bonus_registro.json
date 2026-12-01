@@ -1,0 +1,30 @@
+{
+  "modalidad": "ChatGPT solo nombra tópicos existentes",
+  "limite_gasto_adicional_USD": 0,
+  "gasto_API_USD": 0,
+  "limite_estimado_entrada": 6000,
+  "limite_estimado_salida": 1000,
+  "tokens_entrada_estimados": 3566,
+  "tokens_salida_estimados": 178,
+  "tokens_totales_estimados": 3744,
+  "tokenizador_estimacion": "cl100k_base de tiktoken; no es telemetría de esta conversación",
+  "tokens_reales": "No disponibles en la interfaz",
+  "nombres": {
+    "-1": "Sin tópico asignado",
+    "0": "Economía y actividad empresarial",
+    "1": "Muertes y hallazgos de cuerpos",
+    "2": "Servicios infraestructura y asuntos urbanos",
+    "3": "Candidaturas y partidos",
+    "4": "Alertas meteorológicas y marejadas",
+    "5": "Finanzas públicas y debate legislativo",
+    "6": "Policía drogas y detenciones",
+    "7": "Salud educación y trabajo",
+    "8": "Deportes y figuras públicas",
+    "10": "Caso Hermosilla y controversias judiciales",
+    "11": "Instituciones públicas y caso Monsalve",
+    "12": "Procesos judiciales y testimonios",
+    "15": "Reportes de sismos",
+    "17": "Accidentes de tránsito",
+    "19": "Fallecimientos de figuras públicas"
+  }
+}

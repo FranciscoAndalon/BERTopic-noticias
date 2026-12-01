@@ -1,0 +1,9 @@
+{
+  "truncadas": 655,
+  "promedio_palabras": 359.022,
+  "sha256_corpus": "e9e9beb0bcf4911bf24cd78c546b813a02c4f2fa504dd57012c8a5381c31742e",
+  "modelo": "intfloat/multilingual-e5-small",
+  "revision_encoder": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "huella_embeddings": "516e100447298c9ab1a360b525558ab7377bae305fe5ded3d2bed91d1b4b5f50",
+  "semilla": 42
+}

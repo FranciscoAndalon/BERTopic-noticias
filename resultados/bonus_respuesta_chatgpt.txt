@@ -1,0 +1,16 @@
+-1: Sin tópico asignado
+0: Economía y actividad empresarial
+1: Muertes y hallazgos de cuerpos
+2: Servicios infraestructura y asuntos urbanos
+3: Candidaturas y partidos
+4: Alertas meteorológicas y marejadas
+5: Finanzas públicas y debate legislativo
+6: Policía drogas y detenciones
+7: Salud educación y trabajo
+8: Deportes y figuras públicas
+10: Caso Hermosilla y controversias judiciales
+11: Instituciones públicas y caso Monsalve
+12: Procesos judiciales y testimonios
+15: Reportes de sismos
+17: Accidentes de tránsito
+19: Fallecimientos de figuras públicas
